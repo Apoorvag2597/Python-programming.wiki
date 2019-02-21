@@ -3,7 +3,7 @@
 ##  Class Id:1
 
 ### Task-1: Implementing Naïve Bayes method using scikit-learn library
- In Naive Bayes classifier, We're using gaussian function as the underlying function. So, we're evaluating the model using the Gaussian function. The entire iris data is divided into training data and the test data. The training data is used to train the model and using the test data, we're evaluating the model. The data is divided into training and test data using the validation size. Here, in the code we're taking train and validation variables to do that. The training data is fit on the model using the GaussianNB() function and later validated. LAtr accuracy of the model is printed. The accuracu for the system is 90% in this case
+ In Naive Bayes classifier, We're using gaussian function as the underlying function. So, we're evaluating the model using the Gaussian function. The entire iris data is divided into training data and the test data. The training data is used to train the model and using the test data, we're evaluating the model. The data is divided into training and test data using the validation size. Here, in the code we're taking train and validation variables to do that. The training data is fit on the model using the GaussianNB() function and later validated. Later accuracy of the model is printed. The accuracy for the system is 90% in this case
 
 ### Source Code:
 
@@ -14,7 +14,7 @@
 ![](https://github.com/Apoorvag2597/Python-programming/blob/master/ICP4/wiki/bayesoutput.PNG)
 
 ### Task-2: Implement linear SVM method using scikit library
-     SVM is Support Vector Machine which is used for classification or regression problems. It uses kernel methods to transform the data. Here we're using same validation method to split the data into training and test data. We're importing LinearSVC() function to import the function. Using the training data, the model is fit and later output is predicted.
+SVM is Support Vector Machine which is used for classification or regression problems. It uses kernel methods to transform the data. Here we're using same validation method to split the data into training and test data. We're importing LinearSVC() function to import the function. Using the training data, the model is fit and later output is predicted.
 
 ### Source Code:
 
